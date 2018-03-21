@@ -94,7 +94,7 @@ packages:
     dev: false
     resolution:
       integrity: sha1-tSQ9jz7BqjXxNkYFvA0QNuMKtp8=
-registry: 'https://registry.npmjs.org/'
+registry: 'http://localhost:4873/'
 shrinkwrapMinorVersion: 4
 shrinkwrapVersion: 3
 specifiers:
