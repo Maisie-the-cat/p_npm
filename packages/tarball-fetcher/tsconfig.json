@@ -17,6 +17,12 @@
     },
     {
       "path": "../fetch-from-npm-registry"
+    },
+    {
+      "path": "../cafs"
+    },
+    {
+      "path": "../read-package-json"
     }
   ]
 }
