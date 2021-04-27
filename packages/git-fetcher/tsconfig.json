@@ -16,6 +16,9 @@
       "path": "../fetcher-base"
     },
     {
+      "path": "../prepare-package"
+    },
+    {
       "path": "../types"
     }
   ]
