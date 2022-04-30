@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@pnpm/cafs": "workspace:4.0.0",
-    "@pnpm/core-loggers": "workspace:7.0.0",
+    "@pnpm/create-cafs-store": "workspace:0.0.0",
     "@pnpm/fetcher-base": "workspace:12.0.0",
     "@pnpm/package-requester": "workspace:18.0.1",
     "@pnpm/resolver-base": "workspace:9.0.0",
@@ -24,14 +24,7 @@
     "@pnpm/types": "workspace:8.0.0",
     "@zkochan/rimraf": "^2.1.2",
     "load-json-file": "^6.2.0",
-    "make-empty-dir": "^2.0.0",
-    "mem": "^8.0.0",
-    "p-limit": "^3.1.0",
-    "path-exists": "^4.0.0",
-    "path-temp": "^2.0.0",
     "ramda": "^0.27.1",
-    "rename-overwrite": "^4.0.2",
-    "sanitize-filename": "^1.6.3",
     "ssri": "^8.0.1",
     "write-json-file": "^4.3.0"
   },
