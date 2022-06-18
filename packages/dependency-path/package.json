@@ -31,9 +31,9 @@
   },
   "homepage": "https://github.com/pnpm/pnpm/blob/main/packages/dependency-path#readme",
   "dependencies": {
+    "@pnpm/crypto.base32-hash": "workspace:0.0.0",
     "@pnpm/types": "workspace:8.1.0",
     "encode-registry": "^3.0.0",
-    "rfc4648": "^1.5.1",
     "semver": "^7.3.4"
   },
   "devDependencies": {
