@@ -19,9 +19,6 @@
       "path": "../config"
     },
     {
-      "path": "../create-cafs-store"
-    },
-    {
       "path": "../error"
     },
     {
@@ -31,10 +28,10 @@
       "path": "../fetcher-base"
     },
     {
-      "path": "../store-path"
+      "path": "../node.fetcher"
     },
     {
-      "path": "../tarball-fetcher"
+      "path": "../store-path"
     }
   ]
 }
