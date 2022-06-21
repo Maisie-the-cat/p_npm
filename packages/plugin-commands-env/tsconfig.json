@@ -28,10 +28,7 @@
       "path": "../fetcher-base"
     },
     {
-      "path": "../package-store"
-    },
-    {
-      "path": "../tarball-fetcher"
+      "path": "../node.fetcher"
     }
   ]
 }
