@@ -16,10 +16,10 @@
       "path": "../cafs"
     },
     {
-      "path": "../core-loggers"
+      "path": "../fetcher-base"
     },
     {
-      "path": "../fetcher-base"
+      "path": "../fs.indexed-pkg-importer"
     },
     {
       "path": "../store-controller-types"
