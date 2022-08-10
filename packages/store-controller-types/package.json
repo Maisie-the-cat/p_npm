@@ -35,6 +35,7 @@
   },
   "funding": "https://opencollective.com/pnpm",
   "devDependencies": {
+    "@pnpm/cafs-types": "workspace:*",
     "@pnpm/store-controller-types": "workspace:*"
   },
   "exports": {
