@@ -11,7 +11,7 @@ license.workspace     = true
 repository.workspace  = true
 
 [dependencies]
-miette     = { workspace = true }
+pacquet_diagnostics = { workspace = true }
+
 serde      = { workspace = true }
 serde_yaml = { workspace = true }
-thiserror  = { workspace = true }
