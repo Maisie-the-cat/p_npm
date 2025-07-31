@@ -10,6 +10,9 @@
   ],
   "references": [
     {
+      "path": "../../crypto/shasums-file"
+    },
+    {
       "path": "../../env/node.fetcher"
     },
     {
