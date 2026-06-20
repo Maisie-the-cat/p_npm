@@ -38,8 +38,8 @@
     "@pnpm/hooks.types": "workspace:*",
     "@pnpm/lockfile.types": "workspace:*",
     "@pnpm/resolving.resolver-base": "workspace:*",
+    "@pnpm/resolving.tarball-url": "workspace:*",
     "@pnpm/types": "workspace:*",
-    "get-npm-tarball-url": "catalog:",
     "ramda": "catalog:"
   },
   "devDependencies": {
