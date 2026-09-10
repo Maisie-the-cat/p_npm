@@ -11,7 +11,7 @@ license.workspace     = true
 repository.workspace  = true
 
 [dependencies]
-pnpm-resolving-parse-wanted-dependency = { workspace = true }
+pnpm-package-name = { workspace = true }
 
 derive_more = { workspace = true }
 miette      = { workspace = true }
