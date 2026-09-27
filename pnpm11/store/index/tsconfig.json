@@ -14,6 +14,9 @@
     },
     {
       "path": "../../fs/graceful-fs"
+    },
+    {
+      "path": "../file-mode"
     }
   ]
 }
